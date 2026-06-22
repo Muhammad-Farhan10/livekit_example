@@ -1,0 +1,15 @@
+{
+  "displayName": "Prism Filter",
+  "filterType": "effect",
+  "description": "This is a cool prism effect.",
+  "id": "prism_filter",
+  "version": "1.0.0",
+  "tags": [
+    "effect",
+    "prism",
+    "popular"
+  ],
+  "author": "Nosmai Team",
+  "minSDKVersion": "1.0.0",
+  "created": "2025-01-16T00:00:00.000Z"
+}

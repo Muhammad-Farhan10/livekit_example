@@ -1,0 +1,11 @@
+{
+  "displayName": "Color Invert",
+  "filterType": "effect",
+  "description": "This is a cool invert effect.",
+  "id": "color_invert",
+  "version": "1.0.0",
+  "tags": ["effect", "cool", "popular"],
+  "author": "Nosmai Team",
+  "minSDKVersion": "1.0.0",
+  "created": "2025-01-16T00:00:00.000Z"
+}

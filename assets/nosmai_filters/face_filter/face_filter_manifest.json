@@ -1,0 +1,11 @@
+{
+  "displayName": "Face Filter",
+  "filterType": "effect",
+  "description": "This is a cool face filter effect.",
+  "id": "face_filter",
+  "version": "1.0.0",
+  "tags": ["effect", "face", "popular"],
+  "author": "Nosmai Team",
+  "minSDKVersion": "1.0.0",
+  "created": "2025-01-16T00:00:00.000Z"
+}
